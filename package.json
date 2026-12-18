@@ -1,0 +1,28 @@
+{
+  "name": "svelte-wallpaper-stage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Svelte 5 responsive wallpaper stage with decoded preloading, video playback, and save-data/reduced-motion adaptation.",
+  "license": "MIT",
+  "author": "Darcy-1024",
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "node --test src/lib/*.test.ts"
+  },
+  "dependencies": {
+    "svelte": "^5.20.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^6.2.1",
+    "svelte-check": "^4.4.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.6"
+  }
+}
